@@ -2,7 +2,7 @@
 
 ## 1. Upstream Origin
 - **Upstream Repository:** [minio/madmin-go](https://github.com/minio/madmin-go)
-- **License:** Apache-2.0 (preserved in `LICENSE`)
+- **License:** AGPL-3.0 (preserved in `LICENSE`)
 - **Original Copyright & Attribution:** All upstream copyright notices and contributor attributions remain intact.
 
 ## 2. Purpose of the `@lgcorzo` Maintained Fork
