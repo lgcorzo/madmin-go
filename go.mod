@@ -18,7 +18,7 @@ require (
 	github.com/prometheus/common v0.67.5
 	github.com/prometheus/procfs v0.16.1
 	github.com/prometheus/prom2json v1.4.2
-	github.com/safchain/ethtool v0.6.1
+	github.com/safchain/ethtool v0.7.0
 	github.com/secure-io/sio-go v0.3.1
 	github.com/shirou/gopsutil/v4 v4.25.5
 	github.com/tinylib/msgp v1.6.4
