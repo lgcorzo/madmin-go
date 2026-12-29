@@ -30,7 +30,7 @@ jobs:
         id: go
 
       - name: Check out code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Run golangci-lint (includes deprecation checks)
         uses: golangci/golangci-lint-action@v7
