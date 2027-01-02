@@ -14,7 +14,7 @@ Maintained fork of [minio/madmin-go](https://github.com/minio/madmin-go). It app
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Go administrative SDK used by Dark Gravity operators to configure storage quotas, inspect node health, and automate zero-downtime cluster lifecycle.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Go administrative SDK used by Dark Gravity operators to configure storage quotas, inspect node health, and automate zero-downtime cluster lifecycle.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity enforces **semantic mirroring and sovereign forks** to guarantee total independence from commercial vendors.
